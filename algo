@@ -1,0 +1,28 @@
+  ALGORITHM longueur_Voyelles
+
+VAR
+
+    phrase:chaine 
+    i,longueur, nbVoyelle:entier;
+    caractère:caractère
+   
+Début
+
+    Ecrire("entier une phrase:");
+        lire(phrase);
+        longueur<--longueur(phrase);
+        nbVoyelle<--0
+
+     pour i<--1 à longueur faire;
+        caractère <--minusculeMasiscule(phrase);
+
+            si caractère=(aeiouyAEIOUY),alors;
+                nbVoyelle<--nbVoyelle + 1;     
+            finsi
+    Finpour
+    
+    Ecrire "longueur de la phrase:",longueur;
+    Ecrire "Nombre de voyelles:nbVoyelle";
+Fin    
+
+
